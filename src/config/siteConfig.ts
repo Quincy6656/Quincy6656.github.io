@@ -42,7 +42,7 @@ const pages = resolvePageToggles({
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "Quincy",
+	title: "Quincy的随记",
 
 	// 站点副标题
 	subtitle: "上班摸鱼，下班碎碎念",

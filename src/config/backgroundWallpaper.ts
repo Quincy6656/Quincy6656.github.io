@@ -51,7 +51,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 	// 横幅壁纸和全屏壁纸共享配置
 	common: {
 		// 壁纸遮罩暗度，让横幅文字显示更清晰，0-1之间，值越大越暗
-		dimOpacity: 0.14,
+		dimOpacity: 0.32,
 		// 多视频播放模式："order" 顺序循环，"random" 随机切换（仅当 playerUrl 为数组时生效）
 		playerMode: "random",
 		// 主页横幅文字
@@ -93,6 +93,11 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 					icon: "fa7-brands:x-twitter",
 					url: "https://x.com/XDniwei",
 					showName: true,
+				},
+				{
+					name: "YouTube",
+					icon: "fa7-brands:youtube",
+					url: "https://www.youtube.com/@QUINCY昆西",
 				},
 				{
 					name: "GitHub",
